@@ -1,0 +1,13 @@
+booking_id,guest_name,room_type,room_no,checkin_date,planned_checkout,rate_per_night,late_charge
+B001,Guest One,Standard,101,2026-12-01,2026-12-03,1500,0
+B002,Guest Two,Deluxe,205,2026-12-01,2026-12-04,2500,0
+B003,Guest Three,Suite,301,2026-12-02,2026-12-05,4500,0
+B004,Guest Four,Standard,102,2026-12-02,2026-12-04,1500,0
+B005,Guest Five,Deluxe,206,2026-12-03,2026-12-06,2500,0
+B006,Guest Six,Standard,103,2026-12-03,2026-12-05,1500,0
+B007,Guest Seven,Suite,302,2026-12-04,2026-12-07,4500,0
+B008,Guest Eight,Deluxe,207,2026-12-04,2026-12-06,2500,0
+B009,Guest Nine,Standard,104,2026-12-05,2026-12-08,1500,0
+B010,Guest Ten,Suite,303,2026-12-05,2026-12-09,4500,0
+B011,Guest Eleven,Deluxe,208,2026-12-06,2026-12-08,2500,0
+B012,Guest Twelve,Standard,105,2026-12-06,2026-12-07,1500,0
